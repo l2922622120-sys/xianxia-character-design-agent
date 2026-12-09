@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build / output
+dist/
+build/
+out/
+*.tmp
+*.bak
+
+# Env / secrets — never commit keys or tokens
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
