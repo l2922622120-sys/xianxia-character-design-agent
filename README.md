@@ -9,6 +9,8 @@
 
 ## 快速开始
 
+不想打开并复制 `PROMPT.md` 全文，或手头工具仅有文本能力时，可直接[在线输入一句话生成修仙角色卡与四视图](https://socialistic.ai/zh/skill/xianxia-character-design-agent-0dccd8?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)（页面自带图片生成能力，支持上传参考图，无需本地配置）。
+
 1. 打开 `PROMPT.md`，复制全文。
 2. 把全文粘贴给具备图像生成能力的 Agent（ChatGPT、Claude、Muse 等均可，按其使用方式粘贴为系统提示词或首条指令）。
 3. 说一句话，例如：“来一个妖艳的合欢宗女弟子”。
